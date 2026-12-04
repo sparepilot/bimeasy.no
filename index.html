@@ -19,6 +19,17 @@
   .keys .cmd b { min-width: 9.5em; white-space: nowrap; }
   .beta { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: #fde68a; color: #7c2d12; font: 600 12px var(--mono, monospace); letter-spacing: .04em; vertical-align: 1px; }
   .beta-note { margin-top: 10px; font-size: 15px; color: var(--muted); }
+
+  .promo { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .promo a.card { display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; text-decoration: none;
+    color: inherit; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+  .promo a.card:hover { border-color: var(--accent); }
+  .promo .logo { width: 56px; height: 56px; border-radius: 12px; display: grid; place-items: center; }
+  .promo .logo img { width: 56px; height: 56px; border-radius: 12px; }
+  .promo .logo.firm { background: #10324a; color: #fff; font: 700 17px var(--display, sans-serif); letter-spacing: .02em; }
+  .promo h3 { margin: 0 0 4px; font-size: 20px; }
+  .promo p { margin: 0; font-size: 15px; color: var(--muted); }
+  .promo .go { display: inline-block; margin-top: 8px; font-weight: 600; color: var(--accent); }
 </style>
 </head>
 <body>
@@ -162,6 +173,21 @@
     </div>
     <p class="intro" data-i18n="sup-note">Card statements show DRAFTEASY: the same author as the DraftEasy DWG editor.</p>
   </section>
+
+  <div class="dim" aria-hidden="true"><span data-i18n="d-more">more</span></div>
+  <section id="more">
+    <h2 data-i18n="more-h">Also from the author</h2>
+    <div class="promo">
+      <a class="card" href="https://drafteasy.no">
+        <span class="logo"><img src="drafteasy-icon.svg" alt="" width="56" height="56"></span>
+        <span><h3>DraftEasy</h3><p data-i18n="pr-other">Free DWG and DXF editor for Windows. Open, fix and save AutoCAD drawings without a licence.</p><span class="go">drafteasy.no →</span></span>
+      </a>
+      <a class="card" href="https://ieconsult.no">
+        <span class="logo firm" aria-hidden="true">i.e.</span>
+        <span><h3>I.e. consult AS</h3><p data-i18n="pr-firm">Need HVAC or plumbing design? Early-phase assessments, detailed design of pipes and ventilation, and BIM in Revit. Centrally approved for sanitary, heating, cooling and air-handling installations.</p><span class="go">ieconsult.no →</span></span>
+      </a>
+    </div>
+  </section>
 </main>
 
 <footer class="wrap">
@@ -183,6 +209,10 @@ const STRIPE_URL = "https://buy.stripe.com/eVq3cv5sldar5Cngop4Rq00";
 
 const T = {
   no: {
+    "d-more": "mer",
+    "more-h": "Mer fra samme utvikler",
+    "pr-firm": "Trenger du VVS-prosjektering? Forprosjekt, detaljprosjektering av rør og ventilasjon, og BIM i Revit. Sentralt godkjent for prosjektering av sanitær-, varme-, kjøle- og luftbehandlingsanlegg.",
+    "pr-other": "Gratis DWG- og DXF-editor for Windows. Åpne, rett og lagre AutoCAD-tegninger uten lisens.",
     "h1": "Kontroller IFC-modeller uten tung programvare.",
     "lead": "BIMEasy åpner flere IFC-modeller samtidig, finner kollisjoner og for små avstander, sammenligner versjoner og viser en 2D-plan med PDF under. Uten nett, i Windows, og gratis å bruke nå.",
     "beta-note": "Offentlig beta: den virker på mine egne prosjekter, men ikke alt er testet ennå. Virker noe ikke, si gjerne fra.",
