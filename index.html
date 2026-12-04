@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BIMEasy · fast, offline IFC viewer and model checker for Windows</title>
+<title>BIMEasy (beta) · fast, offline IFC viewer and model checker for Windows</title>
 <meta name="description" content="BIMEasy opens several IFC models together, finds clashes and too-small clearances, compares versions, takes off quantities and shows a 2D plan with a PDF underlay. Offline, for Windows. Free to use now.">
 <meta property="og:title" content="BIMEasy · IFC viewer and model checker for Windows">
 <meta property="og:description" content="Combine IFC models, find clashes and clearances, compare versions, 2D plan with PDF underlay, BCF. Offline, for Windows.">
@@ -17,6 +17,8 @@
 <style>
   .cmds.keys { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
   .keys .cmd b { min-width: 9.5em; white-space: nowrap; }
+  .beta { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: #fde68a; color: #7c2d12; font: 600 12px var(--mono, monospace); letter-spacing: .04em; vertical-align: 1px; }
+  .beta-note { margin-top: 10px; font-size: 15px; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -41,8 +43,9 @@
         <span data-i18n="download">Download for Windows</span>
       </a>
       <a class="btn" href="#support" data-i18n="fuel-btn">Fuel the next version</a>
-      <small><span data-i18n="version">Version</span> <span class="ver"></span> · Windows 10 / 11, 64-bit</small>
+      <small><span data-i18n="version">Version</span> <span class="ver"></span><span class="beta">BETA</span> · Windows 10 / 11, 64-bit</small>
     </div>
+    <p class="beta-note" data-i18n="beta-note">Public beta: it works on my own projects, but not everything is tested yet. If something does not work, please report it.</p>
     <ul class="facts">
       <li>IFC2X3 · IFC4 · IFC4X3</li>
       <li data-i18n="f2">Clashes and clearances</li>
@@ -182,6 +185,7 @@ const T = {
   no: {
     "h1": "Kontroller IFC-modeller uten tung programvare.",
     "lead": "BIMEasy åpner flere IFC-modeller samtidig, finner kollisjoner og for små avstander, sammenligner versjoner og viser en 2D-plan med PDF under. Uten nett, i Windows, og gratis å bruke nå.",
+    "beta-note": "Offentlig beta: den virker på mine egne prosjekter, men ikke alt er testet ennå. Virker noe ikke, si gjerne fra.",
     "download": "Last ned for Windows", "fuel-btn": "Fuel the next version", "version": "Versjon",
     "f2": "Kollisjoner og avstander", "f4": "Ingen konto, ingen opplasting",
     "alt-overview": "BIMEasy med en samlet bygningsmodell: modelltreet til venstre, 3D-visningen med visningskube og egenskapene til en valgt komponent.",
