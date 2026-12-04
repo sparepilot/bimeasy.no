@@ -1,0 +1,14 @@
+bimeasy.no on GitHub Pages
+==========================
+
+1. Repository sparepilot/bimeasy.no (public). All site files are in the root folder.
+2. Settings -> Pages: Deploy from a branch, main, / (root). Custom domain: bimeasy.no (the CNAME file).
+   When the DNS check is green, tick "Enforce HTTPS".
+3. DNS at Simply.com (bimeasy.no -> DNS):
+     @    A      185.199.108.153
+     @    A      185.199.109.153
+     @    A      185.199.110.153
+     @    A      185.199.111.153
+     www  CNAME  sparepilot.github.io.
+4. New program version: change VERSION and DOWNLOAD_URL near the bottom of index.html,
+   add the release under "What's new" (EN and NO blocks), upload index.html.
