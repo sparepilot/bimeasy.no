@@ -49,12 +49,12 @@
     <h1 data-i18n="h1">Check IFC models without the heavy software.</h1>
     <p class="lead" data-i18n="lead">BIMEasy opens several IFC models together, finds clashes and too-small clearances, compares versions and shows a 2D plan with a PDF underneath. Offline, on Windows, and free to use right now.</p>
     <div class="cta">
-      <a class="btn primary" id="download" href="#">
+      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v0.15.1/BIMEasy_Setup_0.15.1.exe">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
         <span data-i18n="download">Download for Windows</span>
       </a>
       <a class="btn" href="#support" data-i18n="fuel-btn">Fuel the next version</a>
-      <small><span data-i18n="version">Version</span> <span class="ver"></span><span class="beta">BETA</span> · Windows 10 / 11, 64-bit</small>
+      <small><span data-i18n="version">Version</span> <span class="ver">0.15.1</span><span class="beta">BETA</span> · Windows 10 / 11, 64-bit</small>
     </div>
     <p class="beta-note" data-i18n="beta-note">Public beta: it works on my own projects, but not everything is tested yet. If something does not work, please report it.</p>
     <ul class="facts">
@@ -193,7 +193,7 @@
 <footer class="wrap">
   <div class="titleblock">
     <div><small data-i18n="tb-project">Project</small><strong>BIMEasy</strong></div>
-    <div><small data-i18n="tb-version">Version</small><strong class="ver"></strong></div>
+    <div><small data-i18n="tb-version">Version</small><strong class="ver">0.15.1</strong></div>
     <div><small data-i18n="tb-format">Format</small><strong>IFC</strong></div>
     <div><small data-i18n="tb-drawn">Drawn by</small><strong>Ilya Ershov</strong></div>
   </div>
@@ -203,6 +203,7 @@
 
 <script>
 // ---- settings: change these when a new version is published ----------------
+// (also update the download href and the .ver texts in the HTML above, so crawlers without JavaScript see them)
 const VERSION = "0.15.1";
 const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v0.15.1/BIMEasy_Setup_0.15.1.exe";
 const STRIPE_URL = "https://buy.stripe.com/eVq3cv5sldar5Cngop4Rq00";
