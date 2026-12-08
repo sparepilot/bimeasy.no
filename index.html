@@ -134,7 +134,7 @@
     </div>
     <div class="feedback-cta">
       <p data-i18n="fb-p">Missing something, or does a model not look right? Tell me. The most useful wishes go into the next version.</p>
-      <a class="btn" href="https://github.com/sparepilot/bimeasy/issues" data-i18n="fb-btn">Report a problem or suggest an improvement</a>
+      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=0.15.1" target="_blank" rel="noopener" data-i18n="fb-btn">Report a problem or suggest an improvement</a>
     </div>
   </section>
 
@@ -275,6 +275,7 @@ function setLang(lang) {
 
 document.querySelectorAll(".ver").forEach(n => { n.textContent = VERSION; });
 document.getElementById("download").href = DOWNLOAD_URL;
+document.getElementById("feedback-link").href = "https://tally.so/r/M1bdr0?product=BIMEasy&version=" + encodeURIComponent(VERSION);
 document.getElementById("stripe-link").href = STRIPE_URL;
 document.querySelectorAll(".langs button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
