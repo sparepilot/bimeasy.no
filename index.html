@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BIMEasy (beta) · fast, offline IFC viewer and model checker for Windows</title>
+  <link rel="canonical" href="https://bimeasy.no/">
 <meta name="description" content="BIMEasy opens several IFC models together, finds clashes and too-small clearances, compares versions, takes off quantities and shows a 2D plan with a PDF underlay. Offline, for Windows. Free to use now.">
 <meta property="og:title" content="BIMEasy · IFC viewer and model checker for Windows">
 <meta property="og:description" content="Combine IFC models, find clashes and clearances, compare versions, 2D plan with PDF underlay, BCF. Offline, for Windows.">
@@ -49,12 +50,12 @@
     <h1 data-i18n="h1">Check IFC models without the heavy software.</h1>
     <p class="lead" data-i18n="lead">BIMEasy opens several IFC models together, finds clashes and too-small clearances, compares versions and shows a 2D plan with a PDF underneath. Offline, on Windows, and free to use right now.</p>
     <div class="cta">
-      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v0.15.1/BIMEasy_Setup_0.15.1.exe">
+      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v0.16.8/BIMEasy_Setup_0.16.8.exe">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
         <span data-i18n="download">Download for Windows</span>
       </a>
       <a class="btn" href="#support" data-i18n="fuel-btn">Fuel the next version</a>
-      <small><span data-i18n="version">Version</span> <span class="ver">0.15.1</span><span class="beta">BETA</span> · Windows 10 / 11, 64-bit</small>
+      <small><span data-i18n="version">Version</span> <span class="ver">0.16.8</span><span class="beta">BETA</span> · Windows 10 / 11, 64-bit</small>
     </div>
     <p class="beta-note" data-i18n="beta-note">Public beta: it works on my own projects, but not everything is tested yet. If something does not work, please report it.</p>
     <ul class="facts">
@@ -113,6 +114,19 @@
   <section id="news">
     <h2 data-i18n="news-h">What's new</h2>
     <div class="changelog">
+      <article class="release" data-block="en" lang="en"><h3>0.16.8 <small>December 2026</small></h3><h4>Added</h4><ul>
+        <li>Solibri-style measuring: the point snaps to corners, edge midpoints, edges and faces, and for the second point also perpendicular to a face or edge. A rubber-band line shows the length; Shift places a free point.</li>
+        <li>ΔX / ΔY / ΔZ legs on measurements, like Dalux (tick box in the Measurements panel).</li>
+        <li>"Model updates available" button in the status bar: one click reloads every changed model and keeps hidden elements, colours and sections.</li>
+        <li>Opacity slider in every colour palette.</li>
+        <li>A look closer to Solibri: smooth shading on round surfaces, thin outlines along sharp edges (Settings → Outlines) and softer light.</li>
+        <li>Help → Performance test: graphics card, triangles, load times and frame rate per model.</li>
+      </ul><h4>Faster</h4><ul>
+        <li>Large models open much faster. Several files and big IFC files are read on several CPU cores, models open straight from the cache while the IFC is read in the background, and walls and slabs with openings, pipes and rebar are built without the slow general geometry kernel. Example: a 110 MB architectural model now builds in 19 s instead of 31 s, a rebar model in 20 s instead of 53 s.</li>
+        <li>Smoother navigation on weaker graphics cards: distant heavy elements are simplified while the view moves, only when the card cannot keep up.</li>
+        <li>Less memory, and hiding elements is quicker.</li>
+        <li>Note: after updating, each model's geometry is rebuilt once the first time you open it.</li>
+      </ul></article>
       <article class="release" data-block="en" lang="en"><h3>0.15.1 <small>December 2026</small></h3><h4>Added</h4><ul>
         <li>Clash view: selecting a clash cuts the model with a horizontal section just above it, or a section box around it, and looks at it from above. Adjustable under the gear button.</li>
         <li>Rooms (IfcSpace) can be selected: Alt + click in 3D, or a click in the 2D plan.</li>
@@ -121,6 +135,19 @@
       </ul></article>
       <article class="release" data-block="en" lang="en"><h3>0.15 <small>December 2026</small></h3><h4>Added</h4><ul>
         <li>First public release as an installer. Earlier development versions were called IFC Samler; their settings and projects are picked up automatically.</li>
+      </ul></article>
+      <article class="release" data-block="no" lang="nb" hidden><h3>0.16.8 <small>desember 2026</small></h3><h4>Lagt til</h4><ul>
+        <li>Måling som i Solibri: punktet fester seg til hjørner, midtpunkt på kanter, kanter og flater, og for det andre punktet også vinkelrett på en flate eller kant. En gummistrikk-linje viser lengden; Shift setter et fritt punkt.</li>
+        <li>ΔX / ΔY / ΔZ-kateter på målinger, som i Dalux (avkrysning i Measurements-panelet).</li>
+        <li>«Model updates available»-knapp i statuslinjen: ett klikk laster inn alle endrede modeller på nytt og beholder skjulte elementer, farger og snitt.</li>
+        <li>Glidebryter for gjennomsiktighet i alle fargepaletter.</li>
+        <li>Mer lik Solibri: myk skyggelegging av runde flater, tynne konturer langs skarpe kanter (Innstillinger → Outlines) og mykere lys.</li>
+        <li>Help → Performance test: skjermkort, trekanter, lastetider og bildefrekvens per modell.</li>
+      </ul><h4>Raskere</h4><ul>
+        <li>Store modeller åpnes mye raskere. Flere filer og store IFC-filer leses på flere prosessorkjerner, modeller åpnes direkte fra hurtigbufferen mens IFC leses i bakgrunnen, og vegger og dekker med åpninger, rør og armering bygges uten den trege generelle geometrikjernen. Eksempel: en arkitektmodell på 110 MB bygges nå på 19 s i stedet for 31 s, en armeringsmodell på 20 s i stedet for 53 s.</li>
+        <li>Jevnere navigering på svakere skjermkort: tunge elementer langt unna forenkles mens visningen beveger seg, bare når skjermkortet ikke henger med.</li>
+        <li>Mindre minnebruk, og det går raskere å skjule elementer.</li>
+        <li>Merk: etter oppdatering bygges geometrien til hver modell på nytt én gang første gang du åpner den.</li>
       </ul></article>
       <article class="release" data-block="no" lang="nb" hidden><h3>0.15.1 <small>desember 2026</small></h3><h4>Lagt til</h4><ul>
         <li>Kollisjonsvisning: når du velger en kollisjon, kuttes modellen med et horisontalt snitt rett over den, eller en snittboks rundt den, og den vises ovenfra. Kan justeres under tannhjulet.</li>
@@ -134,7 +161,7 @@
     </div>
     <div class="feedback-cta">
       <p data-i18n="fb-p">Missing something, or does a model not look right? Tell me. The most useful wishes go into the next version.</p>
-      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=0.15.1" target="_blank" rel="noopener" data-i18n="fb-btn">Report a problem or suggest an improvement</a>
+      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=0.16.8" target="_blank" rel="noopener" data-i18n="fb-btn">Report a problem or suggest an improvement</a>
     </div>
   </section>
 
@@ -193,7 +220,7 @@
 <footer class="wrap">
   <div class="titleblock">
     <div><small data-i18n="tb-project">Project</small><strong>BIMEasy</strong></div>
-    <div><small data-i18n="tb-version">Version</small><strong class="ver">0.15.1</strong></div>
+    <div><small data-i18n="tb-version">Version</small><strong class="ver">0.16.8</strong></div>
     <div><small data-i18n="tb-format">Format</small><strong>IFC</strong></div>
     <div><small data-i18n="tb-drawn">Drawn by</small><strong>Ilya Ershov</strong></div>
   </div>
@@ -204,8 +231,8 @@
 <script>
 // ---- settings: change these when a new version is published ----------------
 // (also update the download href and the .ver texts in the HTML above, so crawlers without JavaScript see them)
-const VERSION = "0.15.1";
-const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v0.15.1/BIMEasy_Setup_0.15.1.exe";
+const VERSION = "0.16.8";
+const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v0.16.8/BIMEasy_Setup_0.16.8.exe";
 const STRIPE_URL = "https://buy.stripe.com/eVq3cv5sldar5Cngop4Rq00";
 
 const T = {
