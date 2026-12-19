@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<!-- Generated from index.html by tools/build_no.py. Do not edit by hand. -->
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIMEasy (beta) · rask IFC-viewer og modellkontroll for Windows, uten nett</title>
+  <link rel="canonical" href="https://bimeasy.no/no/">
+<link rel="alternate" hreflang="en" href="https://bimeasy.no/">
+<link rel="alternate" hreflang="nb" href="https://bimeasy.no/no/">
+<link rel="alternate" hreflang="x-default" href="https://bimeasy.no/">
+<meta name="description" content="BIMEasy åpner flere IFC-modeller samtidig, finner kollisjoner og for små avstander, sammenligner versjoner, tar ut mengder og viser en 2D-plan med PDF under. Uten nett, for Windows. Gratis å bruke nå.">
+<meta property="og:title" content="BIMEasy · IFC-viewer og modellkontroll for Windows">
+<meta property="og:description" content="Samle IFC-modeller, finn kollisjoner og avstander, sammenlign versjoner, 2D-plan med PDF, BCF. Uten nett, for Windows.">
+<meta property="og:image" content="https://bimeasy.no/shot-overview.jpg">
+<meta property="og:url" content="https://bimeasy.no/no/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="BIMEasy">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BIMEasy","url":"https://bimeasy.no/","operatingSystem":"Windows","applicationCategory":"DesignApplication","description":"Fast, offline IFC viewer and model checker for Windows: combine IFC models, find clashes and clearances, compare versions, take off quantities, 2D plan with PDF underlay.","image":"https://bimeasy.no/shot-overview.jpg","softwareVersion":"1.0","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"}}
+</script>
+<link rel="icon" type="image/svg+xml" href="../icon.svg">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .cmds.keys { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .keys .cmd b { min-width: 9.5em; white-space: nowrap; }
+  .beta { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: #fde68a; color: #7c2d12; font: 600 12px var(--mono, monospace); letter-spacing: .04em; vertical-align: 1px; }
+  .beta-note { margin-top: 10px; font-size: 15px; color: var(--muted); }
+
+  .promo { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .promo a.card { display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; text-decoration: none;
+    color: inherit; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+  .promo a.card:hover { border-color: var(--accent); }
+  .promo .logo { width: 56px; height: 56px; border-radius: 12px; display: grid; place-items: center; }
+  .promo .logo img { width: 56px; height: 56px; border-radius: 12px; }
+  .promo .logo.firm { background: #10324a; color: #fff; font: 700 17px var(--display, sans-serif); letter-spacing: .02em; }
+  .promo h3 { margin: 0 0 4px; font-size: 20px; }
+  .promo p { margin: 0; font-size: 15px; color: var(--muted); }
+  .promo .go { display: inline-block; margin-top: 8px; font-weight: 600; color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav class="crumbs"><a class="brand" href="#top"><img src="../icon.svg" alt="" width="40" height="40">BIMEasy</a></nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="no" aria-pressed="true">NO</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="hero">
+    <img class="heroicon" src="../icon.svg" width="72" height="72" alt="">
+    <h1 data-i18n="h1">Kontroller IFC-modeller uten tung programvare.</h1>
+    <p class="lead" data-i18n="lead">BIMEasy åpner flere IFC-modeller samtidig, finner kollisjoner og for små avstander, sammenligner versjoner og viser en 2D-plan med PDF under. Uten nett, i Windows, og gratis å bruke nå.</p>
+    <div class="cta">
+      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v1.0/BIMEasy_Setup_1.0.exe">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+        <span data-i18n="download">Last ned for Windows</span>
+      </a>
+      <a class="btn" href="#support" data-i18n="fuel-btn">Fuel the next version</a>
+      <small><span data-i18n="version">Versjon</span> <span class="ver">1.0</span><span class="beta">BETA</span> · Windows 10 / 11, 64-bit</small>
+    </div>
+    <p class="beta-note" data-i18n="beta-note">Offentlig beta: den virker på mine egne prosjekter, men ikke alt er testet ennå. Virker noe ikke, si gjerne fra.</p>
+    <ul class="facts">
+      <li>IFC2X3 · IFC4 · IFC4X3</li>
+      <li data-i18n="f2">Kollisjoner og avstander</li>
+      <li>BCF 2.1</li>
+      <li data-i18n="f4">Ingen konto, ingen opplasting</li>
+    </ul>
+    <figure class="frame">
+      <img src="../shot-overview.jpg" width="1400" height="788" alt="BIMEasy med en samlet bygningsmodell: modelltreet til venstre, 3D-visningen med visningskube og egenskapene til en valgt komponent." data-i18n-alt="alt-overview">
+    </figure>
+  </section>
+
+  <div class="dim" aria-hidden="true"><span data-i18n="d-features">funksjoner</span></div>
+  <section id="features">
+    <h2 data-i18n="feat-h">Hva den gjør</h2>
+    <p class="intro" data-i18n="feat-p">Laget av en VVS-ingeniør for daglig koordinering: åpne siste modeller, finn det som kolliderer, merk det og send det videre. Modellene blir på din egen PC.</p>
+    <div class="features">
+      <div class="feature"><h3 data-i18n="ft1-h">Samle modeller</h3><p data-i18n="ft1-p">ARK, RIB, VVS, elektro og andre IFC-filer i én visning. En geometricache gjør at store modeller åpnes på sekunder neste gang.</p></div>
+      <div class="feature"><h3 data-i18n="ft2-h">Kollisjoner og avstander</h3><p data-i18n="ft2-p">Sett A mot sett B etter modell, klasse, type eller valgte komponenter. Eksakte kollisjoner og fri avstandskontroll, for eksempel sprinklere nærmere enn 600 mm fra bjelker. Statusene følger med når du kjører kontrollen på nytt.</p></div>
+      <div class="feature"><h3 data-i18n="ft3-h">Se kollisjonen med en gang</h3><p data-i18n="ft3-p">Klikk på en rad: kameraet flyr til paret, kutter modellen rett over og markerer punktet. Avstanden måles.</p></div>
+      <div class="feature"><h3 data-i18n="ft4-h">2D-plan med PDF</h3><p data-i18n="ft4-p">En plantegning ved siden av 3D. Legg en PDF-tegning på etasjen og la BIMEasy plassere den: målestokk fra «1:100» på arket, rotasjon og posisjon fra veggene.</p></div>
+      <div class="feature"><h3 data-i18n="ft5-h">Snitt som i Dalux</h3><p data-i18n="ft5-p">Dra saksehåndtaket for å flytte et snitt. Snittflater fylles, og en snittboks gir seks plan.</p></div>
+      <div class="feature"><h3 data-i18n="ft6-h">Sammenlign versjoner</h3><p data-i18n="ft6-p">Lagt til, fjernet, flyttet og endret mellom to versjoner av en modell, med filtre og en før/etter-tabell.</p></div>
+      <div class="feature"><h3 data-i18n="ft7-h">Mengder</h3><p data-i18n="ft7-p">Antall, lengde, areal og volum gruppert etter klasse, type, etasje, system eller en hvilken som helst egenskap. Eksport til Excel.</p></div>
+      <div class="feature"><h3 data-i18n="ft8-h">BCF-saker</h3><p data-i18n="ft8-p">Hver sak tar vare på kamera, utvalg, skjulte komponenter, snitt og markering. Åpnes i Solibri, BIMcollab, Revit og andre.</p></div>
+      <div class="feature"><h3 data-i18n="ft9-h">Koordinater</h3><p data-i18n="ft9-p">Kontroller plasseringen til hver modell (IfcSite, IfcMapConversion, sann nord), og flytt eller georeferer en modell.</p></div>
+    </div>
+  </section>
+
+  <div class="dim" aria-hidden="true"><span data-i18n="d-screens">skjermbilder</span></div>
+  <section id="screens">
+    <h2 data-i18n="scr-h">Slik ser det ut</h2>
+    <p class="intro" data-i18n="scr-p">Ekte skjermbilder av BIMEasy med åpne eksempelmodeller.</p>
+    <div class="gallery">
+      <figure><div class="frame"><img src="../shot-clearance.jpg" width="1400" height="788" loading="lazy" alt="En avstandskontroll mellom lysarmaturer og søyler og bjelker, med resultatlisten og en markert kollisjon." data-i18n-alt="alt-clearance"></div><figcaption data-i18n="cap-clearance">Fri avstandskontroll: lysarmaturer mot søyler og bjelker.</figcaption></figure>
+      <figure><div class="frame"><img src="../shot-floor-plan.jpg" width="1400" height="788" loading="lazy" alt="En 2D-plantegning ved siden av et 3D-snitt av samme etasje." data-i18n-alt="alt-plan"></div><figcaption data-i18n="cap-plan">2D-planen ved siden av 3D-snittet.</figcaption></figure>
+    </div>
+  </section>
+
+  <div class="dim" aria-hidden="true"><span data-i18n="d-keys">styring</span></div>
+  <section id="keys">
+    <h2 data-i18n="keys-h">Kjent styring</h2>
+    <p class="intro" data-i18n="keys-p">Mus og taster virker omtrent som i Solibri, med en visningskube som i Revit og en gåmodus.</p>
+    <div class="cmds keys">
+      <div class="cmd"><b data-i18n="k-orbit-k">Venstre dra</b><span data-i18n="k-orbit">Roter</span></div>
+      <div class="cmd"><b data-i18n="k-pan-k">Hjul dra</b><span data-i18n="k-pan">Panorer</span></div>
+      <div class="cmd"><b data-i18n="k-zoom-k">Hjul</b><span data-i18n="k-zoom">Zoom</span></div>
+      <div class="cmd"><b>Alt + click</b><span data-i18n="k-space">Velg rommet under markøren</span></div>
+      <div class="cmd"><b>Shift + Home</b><span data-i18n="k-reset">Tilbakestill visning</span></div>
+      <div class="cmd"><b>Ctrl + Z</b><span data-i18n="k-undo">Angre endringer i visning og snitt</span></div>
+    </div>
+  </section>
+
+  <div class="dim" aria-hidden="true"><span data-i18n="d-news">nytt</span></div>
+  <section id="news">
+    <h2 data-i18n="news-h">Nytt i BIMEasy</h2>
+    <div class="changelog">
+      <article class="release" data-block="en" lang="en" hidden><h3>1.0 <small>December 2026</small></h3><h4>Added</h4><ul>
+        <li>AI button: connect Claude Desktop (or another AI app with MCP) to BIMEasy. Ask about the open models in plain language: quantities by class, type, storey, system or any property, which elements miss a property, what is in a room. With "Read and view control" the AI can also select, isolate, colour and section elements for you.</li>
+        <li>Three modes: Off, Read only, Read and view control. Everything stays on your PC (BIMEasy listens only on 127.0.0.1), the IFC files are never changed, and every view change can be undone with Ctrl+Z.</li>
+        <li>Measuring between parallel planes (floor to ceiling, wall to wall) goes straight across instead of along a slanted line.</li>
+        <li>Section commands come first in the right-click menu in 3D.</li>
+        <li>The Info panel tabs wrap to a second row when the panel is narrow.</li>
+      </ul><h4>Fixed</h4><ul>
+        <li>The mouse wheel no longer jumps through the building when an issue is selected.</li>
+        <li>Cleaner section fills: no white patches or huge triangles, painted elements are filled in their own colour, and glass below no longer shows through the fill.</li>
+        <li>Windows in multi-layer Archicad walls cut through every layer.</li>
+        <li>Pipes a few centimetres from a beam no longer disappear into the concrete when seen from far away.</li>
+        <li>Elements you made transparent can be clicked.</li>
+        <li>Rooms placed directly in a storey now show that storey in colours and filters.</li>
+        <li>Note: after updating, each model's geometry is rebuilt once the first time you open it.</li>
+      </ul></article>
+      <article class="release" data-block="en" lang="en" hidden><h3>0.16.8 <small>December 2026</small></h3><h4>Added</h4><ul>
+        <li>Solibri-style measuring: the point snaps to corners, edge midpoints, edges and faces, and for the second point also perpendicular to a face or edge. A rubber-band line shows the length; Shift places a free point.</li>
+        <li>ΔX / ΔY / ΔZ legs on measurements, like Dalux (tick box in the Measurements panel).</li>
+        <li>"Model updates available" button in the status bar: one click reloads every changed model and keeps hidden elements, colours and sections.</li>
+        <li>Opacity slider in every colour palette.</li>
+        <li>A look closer to Solibri: smooth shading on round surfaces, thin outlines along sharp edges (Settings → Outlines) and softer light.</li>
+        <li>Help → Performance test: graphics card, triangles, load times and frame rate per model.</li>
+      </ul><h4>Faster</h4><ul>
+        <li>Large models open much faster. Several files and big IFC files are read on several CPU cores, models open straight from the cache while the IFC is read in the background, and walls and slabs with openings, pipes and rebar are built without the slow general geometry kernel. Example: a 110 MB architectural model now builds in 19 s instead of 31 s, a rebar model in 20 s instead of 53 s.</li>
+        <li>Smoother navigation on weaker graphics cards: distant heavy elements are simplified while the view moves, only when the card cannot keep up.</li>
+        <li>Less memory, and hiding elements is quicker.</li>
+        <li>Note: after updating, each model's geometry is rebuilt once the first time you open it.</li>
+      </ul></article>
+      <article class="release" data-block="en" lang="en" hidden><h3>0.15.1 <small>December 2026</small></h3><h4>Added</h4><ul>
+        <li>Clash view: selecting a clash cuts the model with a horizontal section just above it, or a section box around it, and looks at it from above. Adjustable under the gear button.</li>
+        <li>Rooms (IfcSpace) can be selected: Alt + click in 3D, or a click in the 2D plan.</li>
+        <li>Glass can be clicked, and Settings has "Glass 50 % transparent".</li>
+        <li>Fixed: walls, slabs and doors no longer turn transparent because a layer such as a vapour barrier or glass wool looks like glass.</li>
+      </ul></article>
+      <article class="release" data-block="en" lang="en" hidden><h3>0.15 <small>December 2026</small></h3><h4>Added</h4><ul>
+        <li>First public release as an installer. Earlier development versions were called IFC Samler; their settings and projects are picked up automatically.</li>
+      </ul></article>
+      <article class="release" data-block="no" lang="nb"><h3>1.0 <small>desember 2026</small></h3><h4>Lagt til</h4><ul>
+        <li>AI-knapp: koble Claude Desktop (eller en annen AI-app med MCP) til BIMEasy. Spør om de åpne modellene med vanlige ord: mengder etter klasse, type, etasje, system eller en hvilken som helst egenskap, hvilke elementer som mangler en egenskap, hva som finnes i et rom. Med «Lese og styre visningen» kan AI-en også velge, isolere, fargelegge og snitte elementer for deg.</li>
+        <li>Tre moduser: Av, Bare lese, Lese og styre visningen. Alt blir på din PC (BIMEasy lytter bare på 127.0.0.1), IFC-filene endres aldri, og hver endring i visningen kan angres med Ctrl+Z.</li>
+        <li>Måling mellom parallelle plan (gulv til tak, vegg til vegg) går rett over i stedet for langs en skrå linje.</li>
+        <li>Snittkommandoene kommer først i høyreklikkmenyen i 3D.</li>
+        <li>Fanene i Info-panelet brytes til en ny rad når panelet er smalt.</li>
+      </ul><h4>Rettet</h4><ul>
+        <li>Musehjulet hopper ikke lenger gjennom bygget når en sak er valgt.</li>
+        <li>Renere snittflater: ingen hvite flekker eller store trekanter, fargelagte elementer fylles med sin egen farge, og glass under skinner ikke lenger gjennom fyllet.</li>
+        <li>Vinduer i flersjikts Archicad-vegger går gjennom alle sjikt.</li>
+        <li>Rør noen centimeter fra en bjelke forsvinner ikke lenger inn i betongen sett langt unna.</li>
+        <li>Elementer du har gjort gjennomsiktige, kan klikkes.</li>
+        <li>Rom som ligger direkte i en etasje, får nå den etasjen i farger og filtre.</li>
+        <li>Merk: etter oppdatering bygges geometrien til hver modell på nytt én gang første gang du åpner den.</li>
+      </ul></article>
+      <article class="release" data-block="no" lang="nb"><h3>0.16.8 <small>desember 2026</small></h3><h4>Lagt til</h4><ul>
+        <li>Måling som i Solibri: punktet fester seg til hjørner, midtpunkt på kanter, kanter og flater, og for det andre punktet også vinkelrett på en flate eller kant. En gummistrikk-linje viser lengden; Shift setter et fritt punkt.</li>
+        <li>ΔX / ΔY / ΔZ-kateter på målinger, som i Dalux (avkrysning i Measurements-panelet).</li>
+        <li>«Model updates available»-knapp i statuslinjen: ett klikk laster inn alle endrede modeller på nytt og beholder skjulte elementer, farger og snitt.</li>
+        <li>Glidebryter for gjennomsiktighet i alle fargepaletter.</li>
+        <li>Mer lik Solibri: myk skyggelegging av runde flater, tynne konturer langs skarpe kanter (Innstillinger → Outlines) og mykere lys.</li>
+        <li>Help → Performance test: skjermkort, trekanter, lastetider og bildefrekvens per modell.</li>
+      </ul><h4>Raskere</h4><ul>
+        <li>Store modeller åpnes mye raskere. Flere filer og store IFC-filer leses på flere prosessorkjerner, modeller åpnes direkte fra hurtigbufferen mens IFC leses i bakgrunnen, og vegger og dekker med åpninger, rør og armering bygges uten den trege generelle geometrikjernen. Eksempel: en arkitektmodell på 110 MB bygges nå på 19 s i stedet for 31 s, en armeringsmodell på 20 s i stedet for 53 s.</li>
+        <li>Jevnere navigering på svakere skjermkort: tunge elementer langt unna forenkles mens visningen beveger seg, bare når skjermkortet ikke henger med.</li>
+        <li>Mindre minnebruk, og det går raskere å skjule elementer.</li>
+        <li>Merk: etter oppdatering bygges geometrien til hver modell på nytt én gang første gang du åpner den.</li>
+      </ul></article>
+      <article class="release" data-block="no" lang="nb"><h3>0.15.1 <small>desember 2026</small></h3><h4>Lagt til</h4><ul>
+        <li>Kollisjonsvisning: når du velger en kollisjon, kuttes modellen med et horisontalt snitt rett over den, eller en snittboks rundt den, og den vises ovenfra. Kan justeres under tannhjulet.</li>
+        <li>Rom (IfcSpace) kan velges: Alt + klikk i 3D, eller et klikk i 2D-planen.</li>
+        <li>Glass kan klikkes, og Innstillinger har «Glass 50 % gjennomsiktig».</li>
+        <li>Rettet: vegger, dekker og dører blir ikke lenger gjennomsiktige fordi et sjikt som dampsperre eller glassull ligner glass.</li>
+      </ul></article>
+      <article class="release" data-block="no" lang="nb"><h3>0.15 <small>desember 2026</small></h3><h4>Lagt til</h4><ul>
+        <li>Første offentlige versjon med installasjonsprogram. Tidligere utviklingsversjoner het IFC Samler; innstillinger og prosjekter derfra hentes inn automatisk.</li>
+      </ul></article>
+    </div>
+    <div class="feedback-cta">
+      <p data-i18n="fb-p">Savner du noe, eller ser en modell feil ut? Si fra. De nyttigste ønskene kommer med i neste versjon.</p>
+      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=1.0" target="_blank" rel="noopener" data-i18n="fb-btn">Meld en feil eller foreslå en forbedring</a>
+    </div>
+  </section>
+
+  <div class="dim" aria-hidden="true"><span data-i18n="d-faq">spørsmål</span></div>
+  <section id="faq">
+    <h2 data-i18n="faq-h">Spørsmål</h2>
+    <div class="faq">
+      <details><summary data-i18n="q1">Er det gratis?</summary><p data-i18n="a1">Ja, gratis å laste ned og bruke nå, privat og i jobb. Senere versjoner, eller noen av funksjonene deres, kan bli betalt. En versjon du allerede har installert, kan du fortsatt bruke gratis etter vilkårene den kom med.</p></details>
+      <details><summary data-i18n="q2">Lastes modellene mine opp noe sted?</summary><p data-i18n="a2">Nei. BIMEasy virker uten nett. Ingen konto og ingen sky; modellene blir på din PC. Programmet går bare på nett når du klikker Se etter oppdateringer eller åpner en lenke.</p></details>
+      <details><summary data-i18n="q3">Erstatter den Solibri?</summary><p data-i18n="a3">Ikke helt. BIMEasy dekker den daglige delen: visning, kollisjons- og avstandskontroll, sammenligning av versjoner, mengder og BCF. Regelbasert modellkontroll finnes ikke ennå.</p></details>
+      <details><summary data-i18n="q4">Windows sier «Windows beskyttet PC-en».</summary><p data-i18n="a4">Installasjonsprogrammet er nytt og ennå ikke lastet ned av mange, så SmartScreen advarer. Klikk Mer informasjon og deretter Kjør likevel. Du trenger ikke administratorrettigheter.</p></details>
+      <details><summary data-i18n="q5">Hvilke IFC-filer åpner den?</summary><p data-i18n="a5">IFC2X3, IFC4 og IFC4X3 fra Revit, ArchiCAD, Tekla, MagiCAD og andre programmer. Åpnes ikke en modell, eller ser den feil ut, så meld fra, gjerne med filen hvis den ikke er konfidensiell.</p></details>
+    </div>
+  </section>
+
+  <div class="dim" aria-hidden="true"><span data-i18n="d-support">støtte</span></div>
+  <section id="support">
+    <div class="support-head">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c2 6 9 9 9 19a9 9 0 0 1-18 0c0-5 3-7 4-11 1 3 2 4 4 5 1-5 0-9 1-13Z" fill="#f5a524" stroke="#c2410c" stroke-width="1.4" stroke-linejoin="round"/><path d="M20 22c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 .5 1 1 1.5 2 2 0-2-.5-4 0-6Z" fill="#fde68a"/></svg>
+      <h2 data-i18n="sup-h">Fuel the next version</h2>
+    </div>
+    <p class="intro" data-i18n="sup-p">Sparer BIMEasy deg tid, kan du bidra til neste versjoner. Alle beløp hjelper. Betaling er frivillig, og programmet er det samme om du betaler eller ikke.</p>
+    <div class="pay">
+      <div class="card">
+        <span class="cur">CARD · APPLE PAY · GOOGLE PAY</span>
+        <svg class="qr" viewBox="0 0 168 168" width="168" height="168" aria-hidden="true"><rect x="24" y="44" width="120" height="80" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><rect x="24" y="62" width="120" height="14" fill="currentColor"/><rect x="38" y="96" width="34" height="8" rx="3" fill="currentColor"/></svg>
+        <dl><dt data-i18n="to">Til</dt><dd>Ilya Ershov</dd></dl>
+        <a class="pay-link" id="stripe-link" href="#" data-i18n="pay-card">Betal med kort</a>
+      </div>
+      <div class="card">
+        <span class="cur">USD · EUR · REVOLUT</span>
+        <img class="qr" src="../qr-revolut.svg" width="168" height="168" alt="QR-kode for Revolut" data-i18n-alt="alt-qr-revolut">
+        <dl><dt data-i18n="to">Til</dt><dd>@ilya8akc</dd></dl>
+        <a class="pay-link" href="https://revolut.me/ilya8akc">revolut.me/ilya8akc</a>
+      </div>
+    </div>
+    <p class="intro" data-i18n="sup-note">På kontoutskriften står DRAFTEASY: samme utvikler som DWG-editoren DraftEasy.</p>
+  </section>
+
+  <div class="dim" aria-hidden="true"><span data-i18n="d-more">mer</span></div>
+  <section id="more">
+    <h2 data-i18n="more-h">Mer fra samme utvikler</h2>
+    <div class="promo">
+      <a class="card" href="https://drafteasy.no">
+        <span class="logo"><img src="../drafteasy-icon.svg" alt="" width="56" height="56"></span>
+        <span><h3>DraftEasy</h3><p data-i18n="pr-other">Gratis DWG- og DXF-editor for Windows. Åpne, rett og lagre AutoCAD-tegninger uten lisens.</p><span class="go">drafteasy.no →</span></span>
+      </a>
+      <a class="card" href="https://ieconsult.no">
+        <span class="logo firm" aria-hidden="true">i.e.</span>
+        <span><h3>I.e. consult AS</h3><p data-i18n="pr-firm">Trenger du VVS-prosjektering? Forprosjekt, detaljprosjektering av rør og ventilasjon, og BIM i Revit. Sentralt godkjent for prosjektering av sanitær-, varme-, kjøle- og luftbehandlingsanlegg.</p><span class="go">ieconsult.no →</span></span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="titleblock">
+    <div><small data-i18n="tb-project">Prosjekt</small><strong>BIMEasy</strong></div>
+    <div><small data-i18n="tb-version">Versjon</small><strong class="ver">1.0</strong></div>
+    <div><small data-i18n="tb-format">Format</small><strong>IFC</strong></div>
+    <div><small data-i18n="tb-drawn">Tegnet av</small><strong>Ilya Ershov</strong></div>
+  </div>
+  <p class="legal" data-i18n="legal">© 2026 Ilya Ershov, Nykirke. BIMEasy bruker komponenter med åpen kildekode, som Qt/PySide6, VTK, PyVista, IfcOpenShell, NumPy og PROJ, under deres egne lisenser. Solibri, Dalux og Revit er varemerker for sine eiere; BIMEasy har ingen tilknytning til dem.</p>
+  <p class="legal"><a href="../terms.html" data-i18n="terms-link">Vilkår, refusjon og personvern</a> · <a href="https://github.com/sparepilot/bimeasy">GitHub</a> · <a href="https://drafteasy.no">DraftEasy</a></p>
+</footer>
+
+<script>
+// ---- settings: change these when a new version is published ----------------
+// (also update the download href and the .ver texts in the HTML above, so crawlers without JavaScript see them)
+const VERSION = "1.0";
+const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v1.0/BIMEasy_Setup_1.0.exe";
+const STRIPE_URL = "https://buy.stripe.com/eVq3cv5sldar5Cngop4Rq00";
+
+const T = {
+  no: {
+    "d-more": "mer",
+    "more-h": "Mer fra samme utvikler",
+    "pr-firm": "Trenger du VVS-prosjektering? Forprosjekt, detaljprosjektering av rør og ventilasjon, og BIM i Revit. Sentralt godkjent for prosjektering av sanitær-, varme-, kjøle- og luftbehandlingsanlegg.",
+    "pr-other": "Gratis DWG- og DXF-editor for Windows. Åpne, rett og lagre AutoCAD-tegninger uten lisens.",
+    "h1": "Kontroller IFC-modeller uten tung programvare.",
+    "lead": "BIMEasy åpner flere IFC-modeller samtidig, finner kollisjoner og for små avstander, sammenligner versjoner og viser en 2D-plan med PDF under. Uten nett, i Windows, og gratis å bruke nå.",
+    "beta-note": "Offentlig beta: den virker på mine egne prosjekter, men ikke alt er testet ennå. Virker noe ikke, si gjerne fra.",
+    "download": "Last ned for Windows", "fuel-btn": "Fuel the next version", "version": "Versjon",
+    "f2": "Kollisjoner og avstander", "f4": "Ingen konto, ingen opplasting",
+    "alt-overview": "BIMEasy med en samlet bygningsmodell: modelltreet til venstre, 3D-visningen med visningskube og egenskapene til en valgt komponent.",
+    "d-features": "funksjoner", "feat-h": "Hva den gjør",
+    "feat-p": "Laget av en VVS-ingeniør for daglig koordinering: åpne siste modeller, finn det som kolliderer, merk det og send det videre. Modellene blir på din egen PC.",
+    "ft1-h": "Samle modeller", "ft1-p": "ARK, RIB, VVS, elektro og andre IFC-filer i én visning. En geometricache gjør at store modeller åpnes på sekunder neste gang.",
+    "ft2-h": "Kollisjoner og avstander", "ft2-p": "Sett A mot sett B etter modell, klasse, type eller valgte komponenter. Eksakte kollisjoner og fri avstandskontroll, for eksempel sprinklere nærmere enn 600 mm fra bjelker. Statusene følger med når du kjører kontrollen på nytt.",
+    "ft3-h": "Se kollisjonen med en gang", "ft3-p": "Klikk på en rad: kameraet flyr til paret, kutter modellen rett over og markerer punktet. Avstanden måles.",
+    "ft4-h": "2D-plan med PDF", "ft4-p": "En plantegning ved siden av 3D. Legg en PDF-tegning på etasjen og la BIMEasy plassere den: målestokk fra «1:100» på arket, rotasjon og posisjon fra veggene.",
+    "ft5-h": "Snitt som i Dalux", "ft5-p": "Dra saksehåndtaket for å flytte et snitt. Snittflater fylles, og en snittboks gir seks plan.",
+    "ft6-h": "Sammenlign versjoner", "ft6-p": "Lagt til, fjernet, flyttet og endret mellom to versjoner av en modell, med filtre og en før/etter-tabell.",
+    "ft7-h": "Mengder", "ft7-p": "Antall, lengde, areal og volum gruppert etter klasse, type, etasje, system eller en hvilken som helst egenskap. Eksport til Excel.",
+    "ft8-h": "BCF-saker", "ft8-p": "Hver sak tar vare på kamera, utvalg, skjulte komponenter, snitt og markering. Åpnes i Solibri, BIMcollab, Revit og andre.",
+    "ft9-h": "Koordinater", "ft9-p": "Kontroller plasseringen til hver modell (IfcSite, IfcMapConversion, sann nord), og flytt eller georeferer en modell.",
+    "d-screens": "skjermbilder", "scr-h": "Slik ser det ut", "scr-p": "Ekte skjermbilder av BIMEasy med åpne eksempelmodeller.",
+    "cap-clearance": "Fri avstandskontroll: lysarmaturer mot søyler og bjelker.", "cap-plan": "2D-planen ved siden av 3D-snittet.",
+    "alt-clearance": "En avstandskontroll mellom lysarmaturer og søyler og bjelker, med resultatlisten og en markert kollisjon.",
+    "alt-plan": "En 2D-plantegning ved siden av et 3D-snitt av samme etasje.",
+    "d-keys": "styring", "keys-h": "Kjent styring", "keys-p": "Mus og taster virker omtrent som i Solibri, med en visningskube som i Revit og en gåmodus.",
+    "k-orbit-k": "Venstre dra", "k-orbit": "Roter", "k-pan-k": "Hjul dra", "k-pan": "Panorer", "k-zoom-k": "Hjul", "k-zoom": "Zoom",
+    "k-space": "Velg rommet under markøren", "k-reset": "Tilbakestill visning", "k-undo": "Angre endringer i visning og snitt",
+    "d-news": "nytt", "news-h": "Nytt i BIMEasy",
+    "fb-p": "Savner du noe, eller ser en modell feil ut? Si fra. De nyttigste ønskene kommer med i neste versjon.",
+    "fb-btn": "Meld en feil eller foreslå en forbedring",
+    "d-faq": "spørsmål", "faq-h": "Spørsmål",
+    "q1": "Er det gratis?", "a1": "Ja, gratis å laste ned og bruke nå, privat og i jobb. Senere versjoner, eller noen av funksjonene deres, kan bli betalt. En versjon du allerede har installert, kan du fortsatt bruke gratis etter vilkårene den kom med.",
+    "q2": "Lastes modellene mine opp noe sted?", "a2": "Nei. BIMEasy virker uten nett. Ingen konto og ingen sky; modellene blir på din PC. Programmet går bare på nett når du klikker Se etter oppdateringer eller åpner en lenke.",
+    "q3": "Erstatter den Solibri?", "a3": "Ikke helt. BIMEasy dekker den daglige delen: visning, kollisjons- og avstandskontroll, sammenligning av versjoner, mengder og BCF. Regelbasert modellkontroll finnes ikke ennå.",
+    "q4": "Windows sier «Windows beskyttet PC-en».", "a4": "Installasjonsprogrammet er nytt og ennå ikke lastet ned av mange, så SmartScreen advarer. Klikk Mer informasjon og deretter Kjør likevel. Du trenger ikke administratorrettigheter.",
+    "q5": "Hvilke IFC-filer åpner den?", "a5": "IFC2X3, IFC4 og IFC4X3 fra Revit, ArchiCAD, Tekla, MagiCAD og andre programmer. Åpnes ikke en modell, eller ser den feil ut, så meld fra, gjerne med filen hvis den ikke er konfidensiell.",
+    "d-support": "støtte", "sup-h": "Fuel the next version",
+    "sup-p": "Sparer BIMEasy deg tid, kan du bidra til neste versjoner. Alle beløp hjelper. Betaling er frivillig, og programmet er det samme om du betaler eller ikke.",
+    "sup-note": "På kontoutskriften står DRAFTEASY: samme utvikler som DWG-editoren DraftEasy.",
+    "to": "Til", "pay-card": "Betal med kort", "alt-qr-revolut": "QR-kode for Revolut",
+    "tb-project": "Prosjekt", "tb-version": "Versjon", "tb-format": "Format", "tb-drawn": "Tegnet av",
+    "terms-link": "Vilkår, refusjon og personvern",
+    "legal": "© 2026 Ilya Ershov, Nykirke. BIMEasy bruker komponenter med åpen kildekode, som Qt/PySide6, VTK, PyVista, IfcOpenShell, NumPy og PROJ, under deres egne lisenser. Solibri, Dalux og Revit er varemerker for sine eiere; BIMEasy har ingen tilknytning til dem."
+  }
+};
+
+const nodes = [...document.querySelectorAll("[data-i18n]")];
+const altNodes = [...document.querySelectorAll("[data-i18n-alt]")];
+const EN = {}, EN_ALT = {};
+nodes.forEach(n => { EN[n.dataset.i18n] = n.textContent; });
+altNodes.forEach(n => { EN_ALT[n.dataset.i18nAlt] = n.alt; });
+
+function setLang(lang) {
+  const d = T[lang] || {};
+  nodes.forEach(n => { n.textContent = d[n.dataset.i18n] ?? EN[n.dataset.i18n]; });
+  altNodes.forEach(n => { n.alt = d[n.dataset.i18nAlt] ?? EN_ALT[n.dataset.i18nAlt]; });
+  document.querySelectorAll("[data-block]").forEach(b => { b.hidden = b.dataset.block !== (lang === "no" ? "no" : "en"); });
+  document.documentElement.lang = lang === "no" ? "nb" : lang;
+  document.querySelectorAll(".langs button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  try { localStorage.setItem("lang", lang); } catch (e) { /* storage is optional */ }
+}
+
+document.querySelectorAll(".ver").forEach(n => { n.textContent = VERSION; });
+document.getElementById("download").href = DOWNLOAD_URL;
+document.getElementById("feedback-link").href = "https://tally.so/r/M1bdr0?product=BIMEasy&version=" + encodeURIComponent(VERSION);
+document.getElementById("stripe-link").href = STRIPE_URL;
+document.querySelectorAll(".langs button").forEach(b => b.addEventListener("click", () => {
+  try { localStorage.setItem("lang", b.dataset.lang); } catch (e) { /* storage is optional */ }
+  if (b.dataset.lang === "en") location.href = "../";
+}));
+</script>
+</body>
+</html>

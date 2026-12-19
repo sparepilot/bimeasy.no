@@ -11,4 +11,7 @@ bimeasy.no on GitHub Pages
      @    A      185.199.111.153
      www  CNAME  sparepilot.github.io.
 4. New program version: change VERSION and DOWNLOAD_URL near the bottom of index.html,
-   add the release under "What's new" (EN and NO blocks), upload index.html.
+   add the release under "What's new" (EN and NO blocks), then run
+   python tools/build_no.py
+   to rebuild the Norwegian page no/index.html, update lastmod in sitemap.xml,
+   and upload index.html, no/index.html and sitemap.xml.

@@ -5,10 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BIMEasy (beta) · fast, offline IFC viewer and model checker for Windows</title>
   <link rel="canonical" href="https://bimeasy.no/">
+<link rel="alternate" hreflang="en" href="https://bimeasy.no/">
+<link rel="alternate" hreflang="nb" href="https://bimeasy.no/no/">
+<link rel="alternate" hreflang="x-default" href="https://bimeasy.no/">
 <meta name="description" content="BIMEasy opens several IFC models together, finds clashes and too-small clearances, compares versions, takes off quantities and shows a 2D plan with a PDF underlay. Offline, for Windows. Free to use now.">
 <meta property="og:title" content="BIMEasy · IFC viewer and model checker for Windows">
 <meta property="og:description" content="Combine IFC models, find clashes and clearances, compare versions, 2D plan with PDF underlay, BCF. Offline, for Windows.">
 <meta property="og:image" content="https://bimeasy.no/shot-overview.jpg">
+<meta property="og:url" content="https://bimeasy.no/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BIMEasy">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BIMEasy","url":"https://bimeasy.no/","operatingSystem":"Windows","applicationCategory":"DesignApplication","description":"Fast, offline IFC viewer and model checker for Windows: combine IFC models, find clashes and clearances, compare versions, take off quantities, 2D plan with PDF underlay.","image":"https://bimeasy.no/shot-overview.jpg","softwareVersion":"1.0","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"}}
+</script>
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,12 +59,12 @@
     <h1 data-i18n="h1">Check IFC models without the heavy software.</h1>
     <p class="lead" data-i18n="lead">BIMEasy opens several IFC models together, finds clashes and too-small clearances, compares versions and shows a 2D plan with a PDF underneath. Offline, on Windows, and free to use right now.</p>
     <div class="cta">
-      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v0.16.8/BIMEasy_Setup_0.16.8.exe">
+      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v1.0/BIMEasy_Setup_1.0.exe">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
         <span data-i18n="download">Download for Windows</span>
       </a>
       <a class="btn" href="#support" data-i18n="fuel-btn">Fuel the next version</a>
-      <small><span data-i18n="version">Version</span> <span class="ver">0.16.8</span><span class="beta">BETA</span> · Windows 10 / 11, 64-bit</small>
+      <small><span data-i18n="version">Version</span> <span class="ver">1.0</span><span class="beta">BETA</span> · Windows 10 / 11, 64-bit</small>
     </div>
     <p class="beta-note" data-i18n="beta-note">Public beta: it works on my own projects, but not everything is tested yet. If something does not work, please report it.</p>
     <ul class="facts">
@@ -114,6 +123,21 @@
   <section id="news">
     <h2 data-i18n="news-h">What's new</h2>
     <div class="changelog">
+      <article class="release" data-block="en" lang="en"><h3>1.0 <small>December 2026</small></h3><h4>Added</h4><ul>
+        <li>AI button: connect Claude Desktop (or another AI app with MCP) to BIMEasy. Ask about the open models in plain language: quantities by class, type, storey, system or any property, which elements miss a property, what is in a room. With "Read and view control" the AI can also select, isolate, colour and section elements for you.</li>
+        <li>Three modes: Off, Read only, Read and view control. Everything stays on your PC (BIMEasy listens only on 127.0.0.1), the IFC files are never changed, and every view change can be undone with Ctrl+Z.</li>
+        <li>Measuring between parallel planes (floor to ceiling, wall to wall) goes straight across instead of along a slanted line.</li>
+        <li>Section commands come first in the right-click menu in 3D.</li>
+        <li>The Info panel tabs wrap to a second row when the panel is narrow.</li>
+      </ul><h4>Fixed</h4><ul>
+        <li>The mouse wheel no longer jumps through the building when an issue is selected.</li>
+        <li>Cleaner section fills: no white patches or huge triangles, painted elements are filled in their own colour, and glass below no longer shows through the fill.</li>
+        <li>Windows in multi-layer Archicad walls cut through every layer.</li>
+        <li>Pipes a few centimetres from a beam no longer disappear into the concrete when seen from far away.</li>
+        <li>Elements you made transparent can be clicked.</li>
+        <li>Rooms placed directly in a storey now show that storey in colours and filters.</li>
+        <li>Note: after updating, each model's geometry is rebuilt once the first time you open it.</li>
+      </ul></article>
       <article class="release" data-block="en" lang="en"><h3>0.16.8 <small>December 2026</small></h3><h4>Added</h4><ul>
         <li>Solibri-style measuring: the point snaps to corners, edge midpoints, edges and faces, and for the second point also perpendicular to a face or edge. A rubber-band line shows the length; Shift places a free point.</li>
         <li>ΔX / ΔY / ΔZ legs on measurements, like Dalux (tick box in the Measurements panel).</li>
@@ -135,6 +159,21 @@
       </ul></article>
       <article class="release" data-block="en" lang="en"><h3>0.15 <small>December 2026</small></h3><h4>Added</h4><ul>
         <li>First public release as an installer. Earlier development versions were called IFC Samler; their settings and projects are picked up automatically.</li>
+      </ul></article>
+      <article class="release" data-block="no" lang="nb" hidden><h3>1.0 <small>desember 2026</small></h3><h4>Lagt til</h4><ul>
+        <li>AI-knapp: koble Claude Desktop (eller en annen AI-app med MCP) til BIMEasy. Spør om de åpne modellene med vanlige ord: mengder etter klasse, type, etasje, system eller en hvilken som helst egenskap, hvilke elementer som mangler en egenskap, hva som finnes i et rom. Med «Lese og styre visningen» kan AI-en også velge, isolere, fargelegge og snitte elementer for deg.</li>
+        <li>Tre moduser: Av, Bare lese, Lese og styre visningen. Alt blir på din PC (BIMEasy lytter bare på 127.0.0.1), IFC-filene endres aldri, og hver endring i visningen kan angres med Ctrl+Z.</li>
+        <li>Måling mellom parallelle plan (gulv til tak, vegg til vegg) går rett over i stedet for langs en skrå linje.</li>
+        <li>Snittkommandoene kommer først i høyreklikkmenyen i 3D.</li>
+        <li>Fanene i Info-panelet brytes til en ny rad når panelet er smalt.</li>
+      </ul><h4>Rettet</h4><ul>
+        <li>Musehjulet hopper ikke lenger gjennom bygget når en sak er valgt.</li>
+        <li>Renere snittflater: ingen hvite flekker eller store trekanter, fargelagte elementer fylles med sin egen farge, og glass under skinner ikke lenger gjennom fyllet.</li>
+        <li>Vinduer i flersjikts Archicad-vegger går gjennom alle sjikt.</li>
+        <li>Rør noen centimeter fra en bjelke forsvinner ikke lenger inn i betongen sett langt unna.</li>
+        <li>Elementer du har gjort gjennomsiktige, kan klikkes.</li>
+        <li>Rom som ligger direkte i en etasje, får nå den etasjen i farger og filtre.</li>
+        <li>Merk: etter oppdatering bygges geometrien til hver modell på nytt én gang første gang du åpner den.</li>
       </ul></article>
       <article class="release" data-block="no" lang="nb" hidden><h3>0.16.8 <small>desember 2026</small></h3><h4>Lagt til</h4><ul>
         <li>Måling som i Solibri: punktet fester seg til hjørner, midtpunkt på kanter, kanter og flater, og for det andre punktet også vinkelrett på en flate eller kant. En gummistrikk-linje viser lengden; Shift setter et fritt punkt.</li>
@@ -161,7 +200,7 @@
     </div>
     <div class="feedback-cta">
       <p data-i18n="fb-p">Missing something, or does a model not look right? Tell me. The most useful wishes go into the next version.</p>
-      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=0.16.8" target="_blank" rel="noopener" data-i18n="fb-btn">Report a problem or suggest an improvement</a>
+      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=1.0" target="_blank" rel="noopener" data-i18n="fb-btn">Report a problem or suggest an improvement</a>
     </div>
   </section>
 
@@ -220,7 +259,7 @@
 <footer class="wrap">
   <div class="titleblock">
     <div><small data-i18n="tb-project">Project</small><strong>BIMEasy</strong></div>
-    <div><small data-i18n="tb-version">Version</small><strong class="ver">0.16.8</strong></div>
+    <div><small data-i18n="tb-version">Version</small><strong class="ver">1.0</strong></div>
     <div><small data-i18n="tb-format">Format</small><strong>IFC</strong></div>
     <div><small data-i18n="tb-drawn">Drawn by</small><strong>Ilya Ershov</strong></div>
   </div>
@@ -231,8 +270,8 @@
 <script>
 // ---- settings: change these when a new version is published ----------------
 // (also update the download href and the .ver texts in the HTML above, so crawlers without JavaScript see them)
-const VERSION = "0.16.8";
-const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v0.16.8/BIMEasy_Setup_0.16.8.exe";
+const VERSION = "1.0";
+const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v1.0/BIMEasy_Setup_1.0.exe";
 const STRIPE_URL = "https://buy.stripe.com/eVq3cv5sldar5Cngop4Rq00";
 
 const T = {
