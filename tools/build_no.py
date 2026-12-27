@@ -14,7 +14,7 @@ block = re.search(r"const T = \{\s*no: \{(.*?)\n  \}\n\};", src, re.S).group(1)
 NO = {k: json.loads(v) for k, v in re.findall(r'"([\w-]+)":\s*("(?:[^"\\]|\\.)*")', block)}
 
 HEAD_NO = {
-    "title": "BIMEasy (beta) · rask IFC-viewer og modellkontroll for Windows, uten nett",
+    "title": "BIMEasy · rask IFC-viewer og modellkontroll for Windows, uten nett",
     "description": "BIMEasy åpner flere IFC-modeller samtidig, finner kollisjoner og for små avstander, sammenligner versjoner, tar ut mengder og viser en 2D-plan med PDF under. Uten nett, for Windows. Gratis å bruke nå.",
     "og:title": "BIMEasy · IFC-viewer og modellkontroll for Windows",
     "og:description": "Samle IFC-modeller, finn kollisjoner og avstander, sammenlign versjoner, 2D-plan med PDF, BCF. Uten nett, for Windows.",
