@@ -18,7 +18,7 @@
 <meta property="og:locale" content="nb_NO">
 <meta property="og:site_name" content="BIMEasy">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BIMEasy","url":"https://bimeasy.no/","operatingSystem":"Windows","applicationCategory":"DesignApplication","description":"Fast, offline IFC viewer and model checker for Windows: combine IFC models, find clashes and clearances, compare versions, take off quantities, 2D plan with PDF underlay.","image":"https://bimeasy.no/shot-overview.jpg","softwareVersion":"1.0.2","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BIMEasy","url":"https://bimeasy.no/","operatingSystem":"Windows","applicationCategory":"DesignApplication","description":"Fast, offline IFC viewer and model checker for Windows: combine IFC models, find clashes and clearances, compare versions, take off quantities, 2D plan with PDF underlay.","image":"https://bimeasy.no/shot-overview.jpg","softwareVersion":"1.0.3","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"}}
 </script>
 <link rel="icon" type="image/svg+xml" href="../icon.svg">
 <link rel="apple-touch-icon" href="../icon-180.png">
@@ -59,12 +59,12 @@
     <h1 data-i18n="h1">Kontroller IFC-modeller uten tung programvare.</h1>
     <p class="lead" data-i18n="lead">BIMEasy åpner flere IFC-modeller samtidig, finner kollisjoner og for små avstander, sammenligner versjoner og viser en 2D-plan med PDF under. Uten nett, i Windows, og gratis å bruke nå.</p>
     <div class="cta">
-      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v1.0.2/BIMEasy_Setup_1.0.2.exe">
+      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v1.0.3/BIMEasy_Setup_1.0.3.exe">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
         <span data-i18n="download">Last ned for Windows</span>
       </a>
       <a class="btn" href="#support" data-i18n="fuel-btn">Fuel the next version</a>
-      <small><span data-i18n="version">Versjon</span> <span class="ver">1.0.2</span> · Windows 10 / 11, 64-bit</small>
+      <small><span data-i18n="version">Versjon</span> <span class="ver">1.0.3</span> · Windows 10 / 11, 64-bit</small>
     </div>
     <ul class="facts">
       <li>IFC2X3 · IFC4 · IFC4X3</li>
@@ -122,6 +122,9 @@
   <section id="news">
     <h2 data-i18n="news-h">Nytt i BIMEasy</h2>
     <div class="changelog">
+      <article class="release" data-block="en" lang="en" hidden><h3>1.0.3 <small>December 2026</small></h3><h4>Fixed</h4><ul>
+        <li>The window could freeze for good while a section was being recalculated and a dimension label was on screen, for example when zooming right after moving the section.</li>
+      </ul></article>
       <article class="release" data-block="en" lang="en" hidden><h3>1.0.2 <small>December 2026</small></h3><h4>Added</h4><ul>
         <li>"Add models…" in the right-click menu on empty space in the Model tree.</li>
         <li>If the window stops responding, BIMEasy records where it happened in a log file on your PC. The log is not sent anywhere.</li>
@@ -168,6 +171,9 @@
       </ul></article>
       <article class="release" data-block="en" lang="en" hidden><h3>0.15 <small>December 2026</small></h3><h4>Added</h4><ul>
         <li>First public release as an installer. Earlier development versions were called IFC Samler; their settings and projects are picked up automatically.</li>
+      </ul></article>
+      <article class="release" data-block="no" lang="nb"><h3>1.0.3 <small>desember 2026</small></h3><h4>Rettet</h4><ul>
+        <li>Vinduet kunne henge seg opp for godt når et snitt ble beregnet på nytt mens et mål var synlig på skjermen, for eksempel ved zooming rett etter at snittet var flyttet.</li>
       </ul></article>
       <article class="release" data-block="no" lang="nb"><h3>1.0.2 <small>desember 2026</small></h3><h4>Lagt til</h4><ul>
         <li>«Legg til modeller…» i høyreklikkmenyen på tomt område i modelltreet.</li>
@@ -219,7 +225,7 @@
     </div>
     <div class="feedback-cta">
       <p data-i18n="fb-p">Savner du noe, eller ser en modell feil ut? Si fra. De nyttigste ønskene kommer med i neste versjon.</p>
-      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=1.0.2" target="_blank" rel="noopener" data-i18n="fb-btn">Meld en feil eller foreslå en forbedring</a>
+      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=1.0.3" target="_blank" rel="noopener" data-i18n="fb-btn">Meld en feil eller foreslå en forbedring</a>
     </div>
   </section>
 
@@ -278,7 +284,7 @@
 <footer class="wrap">
   <div class="titleblock">
     <div><small data-i18n="tb-project">Prosjekt</small><strong>BIMEasy</strong></div>
-    <div><small data-i18n="tb-version">Versjon</small><strong class="ver">1.0.2</strong></div>
+    <div><small data-i18n="tb-version">Versjon</small><strong class="ver">1.0.3</strong></div>
     <div><small data-i18n="tb-format">Format</small><strong>IFC</strong></div>
     <div><small data-i18n="tb-drawn">Tegnet av</small><strong>Ilya Ershov</strong></div>
   </div>
@@ -289,8 +295,8 @@
 <script>
 // ---- settings: change these when a new version is published ----------------
 // (also update the download href and the .ver texts in the HTML above, so crawlers without JavaScript see them)
-const VERSION = "1.0.2";
-const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v1.0.2/BIMEasy_Setup_1.0.2.exe";
+const VERSION = "1.0.3";
+const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v1.0.3/BIMEasy_Setup_1.0.3.exe";
 const STRIPE_URL = "https://buy.stripe.com/eVq3cv5sldar5Cngop4Rq00";
 
 const T = {
