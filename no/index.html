@@ -18,7 +18,7 @@
 <meta property="og:locale" content="nb_NO">
 <meta property="og:site_name" content="BIMEasy">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BIMEasy","url":"https://bimeasy.no/","operatingSystem":"Windows","applicationCategory":"DesignApplication","description":"Fast, offline IFC viewer and model checker for Windows: combine IFC models, find clashes and clearances, compare versions, take off quantities, 2D plan with PDF underlay.","image":"https://bimeasy.no/shot-overview.jpg","softwareVersion":"1.0.5","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BIMEasy","url":"https://bimeasy.no/","operatingSystem":"Windows","applicationCategory":"DesignApplication","description":"Fast, offline IFC viewer and model checker for Windows: combine IFC models, find clashes and clearances, compare versions, take off quantities, 2D plan with PDF underlay.","image":"https://bimeasy.no/shot-overview.jpg","softwareVersion":"1.0.6","offers":{"@type":"Offer","price":"0","priceCurrency":"NOK"}}
 </script>
 <link rel="icon" type="image/svg+xml" href="../icon.svg">
 <link rel="apple-touch-icon" href="../icon-180.png">
@@ -59,12 +59,12 @@
     <h1 data-i18n="h1">Kontroller IFC-modeller uten tung programvare.</h1>
     <p class="lead" data-i18n="lead">BIMEasy åpner flere IFC-modeller samtidig, finner kollisjoner og for små avstander, sammenligner versjoner og viser en 2D-plan med PDF under. Uten nett, i Windows, og gratis å bruke nå.</p>
     <div class="cta">
-      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v1.0.5/BIMEasy_Setup_1.0.5.exe">
+      <a class="btn primary" id="download" href="https://github.com/sparepilot/bimeasy/releases/download/v1.0.6/BIMEasy_Setup_1.0.6.exe">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
         <span data-i18n="download">Last ned for Windows</span>
       </a>
       <a class="btn" href="#support" data-i18n="fuel-btn">Fuel the next version</a>
-      <small><span data-i18n="version">Versjon</span> <span class="ver">1.0.5</span> · Windows 10 / 11, 64-bit</small>
+      <small><span data-i18n="version">Versjon</span> <span class="ver">1.0.6</span> · Windows 10 / 11, 64-bit</small>
     </div>
     <ul class="facts">
       <li>IFC2X3 · IFC4 · IFC4X3</li>
@@ -122,6 +122,13 @@
   <section id="news">
     <h2 data-i18n="news-h">Nytt i BIMEasy</h2>
     <div class="changelog">
+      <article class="release" data-block="en" lang="en" hidden><h3>1.0.6 <small>January 2027</small></h3><h4>Added</h4><ul>
+        <li>PDF, PNG and JPG drawings can be dragged from Explorer straight onto the 2D floor plan. The drawing becomes the underlay of the storey you are looking at.</li>
+        <li>Clash check warns when a pipe or duct model has no connections between its parts, and says what to switch on when exporting it. Without connections, joined parts are recognised only by shape, so some of them can be listed as clashes.</li>
+      </ul><h4>Fixed</h4><ul>
+        <li>Parts connected through the same fitting, such as two pipes in one tee or a pipe and a reducer at a bend, are no longer listed as clashes when they touch inside that fitting. The same goes for their insulation. Clashes away from the fitting are still listed.</li>
+        <li>Stopping a clash check halfway no longer marks clashes it did not get to as Resolved.</li>
+      </ul></article>
       <article class="release" data-block="en" lang="en" hidden><h3>1.0.5 <small>December 2026</small></h3><h4>Faster</h4><ul>
         <li>Clash check is several times faster on large models: long checks now use several processor cores. The clashes found are the same.</li>
       </ul><h4>Fixed</h4><ul>
@@ -185,6 +192,13 @@
       </ul></article>
       <article class="release" data-block="en" lang="en" hidden><h3>0.15 <small>December 2026</small></h3><h4>Added</h4><ul>
         <li>First public release as an installer. Earlier development versions were called IFC Samler; their settings and projects are picked up automatically.</li>
+      </ul></article>
+      <article class="release" data-block="no" lang="nb"><h3>1.0.6 <small>januar 2027</small></h3><h4>Lagt til</h4><ul>
+        <li>PDF-, PNG- og JPG-tegninger kan dras fra Filutforsker rett inn på 2D-planen. Tegningen blir underlag for etasjen du ser på.</li>
+        <li>Kollisjonskontrollen sier fra når en rør- eller kanalmodell mangler koblinger mellom delene, og hva du skal slå på når du eksporterer den. Uten koblinger gjenkjennes sammenkoblede deler bare på formen, så noen av dem kan komme med som kollisjoner.</li>
+      </ul><h4>Rettet</h4><ul>
+        <li>Deler som er koblet sammen gjennom samme rørdel, for eksempel to rør i ett grenrør eller et rør og en overgang ved et bend, kommer ikke lenger på kollisjonslisten når de berører hverandre inne i delen. Det samme gjelder isolasjonen deres. Kollisjoner utenfor delen vises fortsatt.</li>
+        <li>Når du stopper en kollisjonskontroll underveis, blir ikke lenger kollisjoner den ikke rakk å kontrollere, merket som løst.</li>
       </ul></article>
       <article class="release" data-block="no" lang="nb"><h3>1.0.5 <small>desember 2026</small></h3><h4>Raskere</h4><ul>
         <li>Kollisjonskontrollen er flere ganger raskere på store modeller: lange kontroller bruker nå flere prosessorkjerner. Kollisjonene som blir funnet, er de samme.</li>
@@ -253,7 +267,7 @@
     </div>
     <div class="feedback-cta">
       <p data-i18n="fb-p">Savner du noe, eller ser en modell feil ut? Si fra. De nyttigste ønskene kommer med i neste versjon.</p>
-      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=1.0.5" target="_blank" rel="noopener" data-i18n="fb-btn">Meld en feil eller foreslå en forbedring</a>
+      <a class="btn" id="feedback-link" href="https://tally.so/r/M1bdr0?product=BIMEasy&amp;version=1.0.6" target="_blank" rel="noopener" data-i18n="fb-btn">Meld en feil eller foreslå en forbedring</a>
     </div>
   </section>
 
@@ -312,7 +326,7 @@
 <footer class="wrap">
   <div class="titleblock">
     <div><small data-i18n="tb-project">Prosjekt</small><strong>BIMEasy</strong></div>
-    <div><small data-i18n="tb-version">Versjon</small><strong class="ver">1.0.5</strong></div>
+    <div><small data-i18n="tb-version">Versjon</small><strong class="ver">1.0.6</strong></div>
     <div><small data-i18n="tb-format">Format</small><strong>IFC</strong></div>
     <div><small data-i18n="tb-drawn">Tegnet av</small><strong>Ilya Ershov</strong></div>
   </div>
@@ -323,8 +337,8 @@
 <script>
 // ---- settings: change these when a new version is published ----------------
 // (also update the download href and the .ver texts in the HTML above, so crawlers without JavaScript see them)
-const VERSION = "1.0.5";
-const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v1.0.5/BIMEasy_Setup_1.0.5.exe";
+const VERSION = "1.0.6";
+const DOWNLOAD_URL = "https://github.com/sparepilot/bimeasy/releases/download/v1.0.6/BIMEasy_Setup_1.0.6.exe";
 const STRIPE_URL = "https://buy.stripe.com/eVq3cv5sldar5Cngop4Rq00";
 
 const T = {
